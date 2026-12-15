@@ -137,7 +137,52 @@ while True:
                 print(f"Aastal {aasta} (tulevikus) on inflatsioon oma töö teinud.")
                 print(f"Sinu tänase {raha} € ostujõud on tulevikus umbes {väärtus} tänast eurot (või krüptokrediiti).")
             print("-" * 55)
-
+                      #  lisa: ühtne ostujõud (leib ja piim) ning lisarahaühikud ---
+            if aasta < 800:
+                print("Ostujõu võrdlus: tol ajal polnud raha ega poode, kust leiba või piima osta.")
+            elif 800 <= aasta <= 1917:
+                leiba = (raha * 15) / 0.4
+                piima = (raha * 15) / 0.3
+                print(f"Ostujõu hinnang (hõbe/mündid): selle väärtuse eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
+            elif 1918 <= aasta <= 1927:
+                margad = raha * 350
+                pennid = round((margad % 1) * 100)
+                leiba = margad / 25.0
+                piima = margad / 20.0
+                print(f"Ostujõu hinnang (Eesti mark): selle eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
+                print(f"Täpsemalt (Eesti mark): {int(margad)} marka ja u {pennid} penni.")
+            elif 1928 <= aasta <= 1940:
+                kroonid = raha * 3.5
+                sendid = round((kroonid % 1) * 100)
+                leiba = kroonid / 0.2
+                piima = kroonid / 0.16
+                print(f"Ostujõu hinnang (Eesti kroon I): selle eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
+                print(f"Täpsemalt (EEK I): {int(kroonid)} krooni ja u {sendid} senti.")
+            elif 1941 <= aasta <= 1991:
+                rublad = raha * 2.5
+                kopikad = round((rublad % 1) * 100)
+                leiba = rublad / 0.22
+                piima = rublad / 0.28
+                print(f"Ostujõu hinnang (rubla): selle eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
+                print(f"Täpsemalt (rubla): {int(rublad)} rubla ja u {kopikad} kopikat.")
+            elif 1992 <= aasta <= 2010:
+                kroonid_ametlik = round(raha * 15.6466, 2)
+                sendid_ametlik = round((kroonid_ametlik % 1) * 100)
+                leiba = kroonid_ametlik / 8.0
+                piima = kroonid_ametlik / 6.5
+                print(f"Ostujõu hinnang (taasiseseisvunud kroon): selle eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
+                print(f"Täpsemalt (EEK II, kurss 15,6466): {kroonid_ametlik:.2f} krooni (sh {sendid_ametlik} senti).")
+            elif 2011 <= aasta <= 2026:
+                sendid_eur = int(round(raha * 100))
+                leiba = raha / 1.3
+                piima = raha / 1.0
+                print(f"Ostujõu hinnang (euro): selle eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
+                print(f"Täpsemalt (euro): {raha:.2f} € ehk {sendid_eur} senti.")
+            else:
+                tulevik = raha * 0.4
+                leiba = tulevik / 2.2
+                piima = tulevik / 1.7
+                print(f"Ostujõu hinnang (tulevik): selle eest saaks umbes {leiba:.1f} pätsi leiba või {piima:.1f} liitrit piima.")
             uuesti = input("\nKas soovid teha uue ajareisi? (jah/ei): ")
             if uuesti.lower() == "ei":
                 lõpeta = True
