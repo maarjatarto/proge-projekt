@@ -76,6 +76,7 @@ class Ajareis:
         self.poosas = self.laadi_pilt("põõsad-1000marka.png", (900, 500))
         self.leib = self.laadi_pilt("leib2.webp", (100, 100))
         self.piim = self.laadi_pilt("piim.webp", (100, 100))
+        self.eesti = self.laadi_pilt("eesti_kaart.png", (230, 150))
         self.ikoon = self.laadi_pilt("ikoon_100marka.png", None)
 
         uus_suurus = (
@@ -503,6 +504,8 @@ class Ajareis:
     def joonista_ajaloekraan(self):
         self.joonista_infotekst("Ole ettevaatlik!", self.ajaloo_read, VALGE)
 
+        self.ekraan.blit(self.eesti, (386, 420))
+        
     def joonista_rahavahetusekraan(self):
         self.joonista_infotekst(
             "Rahavahetus ja ostujõud",
