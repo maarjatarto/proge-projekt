@@ -98,18 +98,19 @@ RAHAD = [
 
 
 def laadi_pilt(failinimi, suurus=None):
-    
-    # laadib pildi programmi kaustast ja muudab soovi korral suurust
-    
+    # laadib pildi programmi kaustast ja muudab soovi korral suurus
     pilt = pygame.image.load(os.path.join(KAUST, failinimi)).convert_alpha()
-    return pygame.transform.smoothscale(pilt, suurus) if suurus else pilt
+    if suurus:
+        return pygame.transform.smoothscale(pilt, suurus) 
+    else:
+        pilt
 
 
 def leia_periood(tabel, aasta):
-    
     # tagastab tabeli esimese rea, mille lõppaasta pole veel möödas
-    
-    return next(rida for rida in tabel if aasta <= rida[0])
+    for rida in tabel:
+        if aasta <= rida[0]:
+            return rida
 
 
 def kirjelda_ajastut(aasta):
@@ -119,7 +120,6 @@ def kirjelda_ajastut(aasta):
     tee = os.path.join(KAUST, "eestiajastud1.csv")
     
     with open(tee, encoding="utf-8") as fail:
-    
         for rida in fail:
             # rea kuju: algus, lõpp;, ajastu, mure1, mure2, hea uudis
             vahemik, kirjeldus = rida.strip().split(";,")
