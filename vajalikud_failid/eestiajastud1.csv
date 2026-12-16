@@ -1,0 +1,55 @@
+-13000,-9001;,jääaja lõpp,jäämassid,külmad ilmad,Eesti ala vabaneb jääst
+-9000,-5001;,mesoliitikum ehk keskmine kiviaeg,tulekivi nappus,hõimudevahelised tülid,Kunda kultuuri inimesed valmistavad ilusaid luu- ja sarvriistu
+-5000,-1801;,neoliitikum ehk noorem kiviaeg,külmad talved,toidupuudus,tehakse ilusadi kamm- ja nöörkeraamika nõusid
+-1800,-501;,pronksiaeg,Kaali peale langenud meteoriit,asustuse hõrenemine,hakati kasvatama karja ja ehitati kindluseid
+-500,449;,vanem rauaaeg,libahundid,rootsi kuningas Grim,õpitakse ise soomaagist rauda sulatama
+450,599;,keskmine rauaaeg ja rahvaste rändeaeg,viikindite rüüsteretked,suured matmised,rajati suuri linnuseid mitmes Eestimaa otsas
+600,799;,eelviikingiaeg,viikindite rüüsteretked,lahingud,kujuneb traditsiooniline küla ja külaühiskond
+800,1029;,viikingiaeg,viikingitest sõdalased,Kiievi-Vene riigi kasv,tähtsaks muutub Läänemerelt Bütsantsi viiv veetee
+1030,1207;,Tartu linnuse pärast võitlemise aeg,Mõõgavendade ordu asutamine,ristisõdade väljakuulutamine ,Eesti nimi jõuab esimest korda kaardile
+1208,1226;,muistse vabadusvõitluse aeg,ordurüütlite sõjaretked,sundristimine,eestlased võidavad vägevalt Ümera lahingus
+1227,1342;,võõrvõimu algussajand,Liivimaa kodusõjad,ikaldusest tulnud nälg,linnad saavad Hansa liikmeks
+1343,1345;,Jüriöö ülestõusu aeg,lahingud,tulekahjud,põletati mõisasid ja kirikuid
+1346,1557;,Vana-Liivimaa aeg,katk,sõjad Vene riigiga,valmis Tartu Toomkirik
+1558,1582;,Liivimaa sõja aeg,nälg,katk,Saksa feodaalide senine poliitiline võim nõrgenes
+1583,1628;,Rootsi-Poola sõdade aeg,katk,nälg,Hiiumaale asutatakse esimene klaasikoda
+1629,1699;,Rootsi aeg,katk,nälg,Tartusse ehitatakse ülikool
+1700,1710;,Põhjasõja aeg,venelaste rüüsteretked,suur katk,Rootsi sõjavägi võidab venelasi Narva lahingus
+1711,1856;,Vene aeg,pärisorjus,Tartu suurpõleng,Tartu ülikool avatakse taas
+1857,1880;,rahvusliku ärkamise aeg,näljahäda,mõisnike võim,toimub esimene üldlaulupidu
+1881,1904;,venestusaeg,vene õppekeel koolides,venekeelne asjaajamine,Eesti Üliõpilaste Selts saab oma sinimustvalge lipu
+1905,1913;,1905. aasta revolutsiooni aeg,sõja- ja välikohtud,mõisate põletamine,lubatakse eestikeelsed erakoolid
+1914,1916;,Esimese maailmasõja aeg,mobilisatsioon Vene armeesse,toiduainete puudus,hakatakse kaevandama põlevkivi
+1917,1918;,revolutsiooniaeg,enamlaste võimuhaaramine,Saksa okupatsioon,kuulutatakse välja Eesti Vabariik
+1919,1920;,Vabadussõja aeg,punaväe pealetung,Landeswehri sõda,Tartu rahuleping toob iseseisvuse
+1921,1938;,Eesti Vabariigi rahuaeg,majanduskriis,kommunistide riigipöördekatse,Eesti sai endale lõpuks ometi oma riigi
+1939,1940;,Esimene Nõukogude aeg,venelastega baasidelepingu sõlmimine ,Punaarmee sissemarss,eestlased jõuavad veel põgeneda Soome ja Rootsi
+1941,1944;,Saksa okupatsioon,mobilisatsioon Saksa sõjaväkke,Tallinna pommitamine,vähemalt ei ole vene aeg
+1945,1986;,Nõukogude okupatsioon,märtsiküüditamine,kolhooside sundasutamine,Tallinnast tuleb esimene telesaade
+1987,1990;,Rahvarinde aeg,Moskva ähvardused,Interliikumine,Balti kett ühendab Tallinna Vilniusega
+1991,1991;,iseseisvuse taastamise aeg,augustiputš,Pihkva dessantdiviisi saabumine Tallinna,Island tunnustab esimesena Eesti Vabariiki
+1992,1994;,taasiseseisvumisaeg,talongid,parvlaeva Estonia hukk,viimased Vene väed lahkuvad Eestist
+1995,1999;,Tiigrihüppe aeg,majanduskrahh,valitsuskriisid,Tallinna vanalinn kantakse UNESCO nimistusse
+2000,2004;,Euroopa Liiduga ühinemise aeg,metanoolimürgitused,keeristormid,Eesti saab NATO ja Euroopa Liidu liikmeks
+2005,2007;,Eesti-Vene tulemusteta piirilepingu aeg,tänavarahutused,Pronksiöö,Tallinnas avatakse KUMU
+2008,2010;,majandussurutis aeg,tööpuudus,palgakärped,Eesti võetakse OECD liikmeks
+2011,2013;,eurole ülemineku aeg,väljaränne Soome,elektri kallinemine,Tallinn on Euroopa kultuuripealinn
+2014,2016;,Krimmi annekteerimise järgne aeg,Eston Kohvri rööv,Euroopa rändekriis,Eesti pakub esimese riigina maailmas e-residentsust
+2017,2019;,Eesti Vabariigi juubeliaeg,Danske panga rahapesuskandaal,2018. aasta põud,Eesti on esimest korda Euroopa Liidu Nõukogu eesistuja
+2020,2021;,koroonaaeg,liikumispiirangud,distantsõpe,Eesti epeenaiskond võidab Tokyos olümpiakulla
+2022,2024;,energiakriisi aeg,kiire hinnatõus,Venemaa täiemahuline sõda Ukrainas,Tartu on Euroopa kultuuripealinn
+2025,2026;,kaitsevõime kasvatamise aeg,toidu kallinemine,eksinud sõjadroonid,Eesti elektrivõrk ühendatakse Venemaa asemel Mandri-Euroopaga
+2027,2034;,Rail Balticu aeg,ehituse venimine,kasvav riigivõlg,Tallinnast pääseb lõpuks rongiga Varssavisse
+2035,2059;,tehisaru aeg,töökohtade kadumine,rahvastiku vananemine,robotid roogivad kõik kõnniteed lumest puhtaks
+2060,2099;,kliimasoojenemise aeg,põuased suved,lumeta talved,Saaremaal valmivad arbuusid ja viinamarjad
+2100,2199;,üleujutuste aeg,meretaseme tõus,Pärnu vee alla jäämine,Suur Munamägi jääb kuivaks
+2200,2299;,kliimapagulaste aeg,joogivee nappus,elamispinna puudus,eesti keelt õpib üle kümne miljoni inimese
+2300,2399;,inimkonna massilise väljasuremise aeg,tundmatu viirus,toiduvarude lõppemine,metsataludes elavad eestlased on isolatsiooniga ammu harjunud
+2400,2599;,Marsile kolimise aeg,tolmutormid,koduigatsus,Marsil toimub esimene üldlaulupidu
+2600,2799;,tulnukate sissetungi aeg,lendavad taldrikud,inimröövid,tulnukad ei suuda eesti keele käändeid ära õppida
+2800,2999;,tulnukate võimu aeg,asteroidikaevanduste orjus,tulnukakeelne asjaajamine,Tartu ülikool avatakse Marsil taas
+3000,3099;,Teise Vabadussõja aeg,kosmoselaevastiku rünnakud,laserkahurite nappus,Tartus sõlmitakse järjekordne rahuleping
+3100,4999;,galaktikatevaheliste sõdade aeg,antiainepommid,Andromeeda ultimaatum,Island tunnustab esimesena Eesti Galaktilist Vabariiki
+5000,9999;,galaktilise rahu aeg,igavus,ussiaukude ummikud,Eesti võetakse Linnutee Liidu liikmeks
+10000,12999;,uus jääaeg,jäämassid,külmad ilmad,Eesti ala vabaneb kunagi jälle jääst
+13000,1000000;,maailmalõpuaeg,mustad augud,põrgusse minek,osad päästetakse ja nad saavad taevasse
