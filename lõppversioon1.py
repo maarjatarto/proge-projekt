@@ -37,12 +37,8 @@
 # Palju Eesti ajaloost ja allikate usaldusväärsusest
 
 
-import os
 import random
-
 import pygame
-
-KAUST = os.path.dirname(os.path.abspath(__file__))
 
 LAIUS = 1000
 KORGUS = 700
@@ -99,11 +95,11 @@ RAHAD = [
 
 def laadi_pilt(failinimi, suurus=None):
     # laadib pildi programmi kaustast ja muudab soovi korral suurus
-    pilt = pygame.image.load(os.path.join(KAUST, failinimi)).convert_alpha()
+    pilt = pygame.image.load(failinimi).convert_alpha()
     if suurus:
         return pygame.transform.smoothscale(pilt, suurus) 
     else:
-        pilt
+        return pilt
 
 
 def leia_periood(tabel, aasta):
@@ -114,12 +110,8 @@ def leia_periood(tabel, aasta):
 
 
 def kirjelda_ajastut(aasta):
-    
     # loeb CSV-failist aastale vastava ajastu kirjelduse
-    
-    tee = os.path.join(KAUST, "eestiajastud1.csv")
-    
-    with open(tee, encoding="utf-8") as fail:
+    with open("eestiajastud1.csv", encoding="utf-8") as fail:
         for rida in fail:
             # rea kuju: algus, lõpp;, ajastu, mure1, mure2, hea uudis
             vahemik, kirjeldus = rida.strip().split(";,")
@@ -176,7 +168,7 @@ class Ajareis:
         self.kell = pygame.time.Clock()
         self.tootab = True
 
-        fondi_fail = os.path.join(KAUST, "ParkLaneNF.ttf")
+        fondi_fail = "ParkLaneNF.ttf"
         
         self.font_pealkiri = pygame.font.Font(fondi_fail, 52)
         self.font_tekst = pygame.font.Font(fondi_fail, 32)
