@@ -1,9 +1,28 @@
+# Tehisaru kasutus:
+# Kasutasime tehisaru abi ideede läbiarutamisel, ka tsükli lõpetamise parandamiseks ja vigade silumiseks.
+# Paari ajavahemiku ja ostujõu valemi täpsustamisel. 
+# eesti_ajastud.csv on loodud tehisaruga, andes talle ette Eesti Entsüklopeedia lehelt Eesti ajaloo kronoloogia.
+
+# Mida pidime parandama või muutma:
+# Tegime rahaühikud täpsemaks (sendid, pennid)
+# Tõstsime vajalikud varafailid (fondi, pildid ja CSV-faili) õigesse kausta, et vältida FileNotFoundError-it, 
+# Sidusime rahaühikute ja ostujõu arvutused GUI vaadetega.
+# Lisasime ostujõu osa, mis annaks näiteid palju asju (piim, leib) sisestatud raha eest saaks osta.
+# Kasutajaliides
+
+# Mida õppisime:
+# Allikate usaldusväärsusest
+# Õppisime graafilise liidese tööpõhimõtteid Pygame'is, failiteede ja sõltuvuste haldamist eri keskkondades, koostööd
+# ühise koodibaasi kallal ning koodi testimist ja silumist enne esitamist.
+
+
 # AJAREIS EESTI RAHAS
 # Vajalik: pip install pygame-ce
 #
 # Hoia see fail samas kaustas järgmiste failidega:
 # ParkLaneNF.ttf, lill.png, lilleke3.png, raam-1000.png,
 # põõsad-1000marka.png, ikoon_100marka.png, eestiajastud1.csv.
+
 
 
 import os
