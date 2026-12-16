@@ -134,17 +134,19 @@ def arvuta_ostujoud(summa, aasta):
             f"Aastal {aasta} rahatähti veel ei tuntud.",
             f"Sinu {summa:.2f} € asemel kaupleksid sa hoopis hõbevalge, "
             "karusnahkade või viljaga!",
-        ]
+        ], 0, 0
 
     _, yhik, kurss, leiva_hind, piima_hind, selgitus = leia_periood(
         RAHAD, aasta)
     raha = summa * kurss
+    leibu = raha/ leiva_hind
+    liitreid = raha / piima_hind
     return [
         selgitus,
         f"{summa:.2f} eurot oleks väärt ligikaudu {raha:.2f} {yhik}.",
         f"Selle eest saaks umbes {raha / leiva_hind:.1f} pätsi leiba "
         f"või {raha / piima_hind:.1f} liitrit piima.",
-    ]
+    ], leibu, liitreid
 
 
 class Ajareis:
@@ -389,6 +391,12 @@ class Ajareis:
             y += 48
         self.joonista_nupp(self.edasi_nupp, "Edasi")
 
+    def joonista_kogus(self, pilt, tekst, x):
+        # joonistab pildi kohale x ja selle järele suurelt koguse
+        self.ekraan.blit(pilt, (x, 450))
+        kogus = self.font_pealkiri.render(tekst, True, HELE_KULD)
+        self.ekraan.blit(kogus, kogus.get_rect(midleft=(x + 115, 500)))
+    
     def joonista_lopuekraan(self):
         # kuvab reisi kokkuvõtte ning uue reisi ja sulgemise nupud
         self.kirjuta("AJAREIS LÕPPES!", self.font_pealkiri, KULD, 180)
@@ -418,8 +426,10 @@ class Ajareis:
             self.ekraan.blit(self.raam, (0, 0))
         elif self.olek == "rahavahetus":
             self.joonista_infoekraan("Rahavahetus ja ostujõud")
-            self.ekraan.blit(self.leib, (200, 450))
-            self.ekraan.blit(self.piim, (700, 450))
+            if self.leibu:
+                self.joonista_kogus(self.leib, f"x {int(self.leibu)}", 130)
+                self.joonista_kogus(self.piim, f"x {int(self.liitreid)} l",
+                                    550)
             self.ekraan.blit(self.raam, (0, 0))
         else:
             self.joonista_lopuekraan()
