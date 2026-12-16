@@ -3,8 +3,10 @@
 
 
 # Autorid: Maarja Tarto ja Huko Orro
-# Eeskuju: 
+# Inspiratsiooni saime siit https://www.nationalarchives.gov.uk/currency-converter/
+# Allikad ajaloolste materjalide jaoks: Eesti Entsüklopeeida, Wikipeedia, Eesti Pank, Tapa Muuseum
 
+# Kirjeldus:
 # Mängija sisestab summa eurodes ja aasta. Programm kirjeldab selle aja
 # Eestit ning näitab, kui palju raha, leiba ja piima summa eest saaks.
 
@@ -16,26 +18,23 @@
 
 
 
-
-
 # Tehisaru kasutus:
-# Kasutasime tehisaru abi ideede läbiarutamisel, ka koodi lõpetamise parandamiseks ja vigade silumiseks
+# Kasutasime tehisaru abi ideede läbiarutamisel, koodi parandamiseks ja vigade silumiseks
 # Paari ajavahemiku ja ostujõu valemi täpsustamisel. 
 # eesti_ajastud.csv on loodud tehisaruga, andes talle ette Eesti Entsüklopeedia lehelt Eesti ajaloo kronoloogia.
-# pygame'i funktsioonid, tehnilised ülesanded ja objektide liigutamine on loodud tehisaru abiga
-# lühendasime tehisaru abil ka programmi pikkust, et see oleks optimaalsem
+# Pygame'i funktsioonid, tehnilised ülesanded ja objektide liigutamine on loodud tehisaru abiga
+# Lühendasime tehisaru abil ka programmi pikkust, et see oleks optimaalsem 
 
 
 # Mida pidime parandama või muutma:
 # Tegime rahaühikud täpsemaks (sendid, pennid)
-# Tõstsime vajalikud varafailid (fondi, pildid ja CSV-faili) õigesse kausta, et vältida FileNotFoundError-it, 
-# Sidusime rahaühikute ja ostujõu arvutused GUI vaadetega.
+# Lõime ka oletusliku tulevikuperspektiivi
 # Lisasime ostujõu osa, mis annaks näiteid palju asju (piim, leib) sisestatud raha eest saaks osta.
 # Kasutajaliides oli tervikuna puudu
 
 # Mida õppisime:
 # Õppisime graafilise liidese tööpõhimõtteid Pygame'is, failiteede ja sõltuvuste haldamist eri keskkondades
-# Õppisime ka koostööd ja ühise koodibaasi kallal ning koodi testimist ja silumist enne esitamist.
+# Õppisime ka koostööd ja tööd ühise koodi kallal ning koodi väga palju testimist ja silumist 
 # Palju Eesti ajaloost ja allikate usaldusväärsusest
 
 
