@@ -17,7 +17,6 @@
 #    ikoon_100marka.png, eesti_kaart.png, leib2.webp, piim.webp
 
 
-
 # Tehisaru kasutus:
 # Kasutasime tehisaru abi ideede läbiarutamisel, koodi parandamiseks ja vigade silumiseks
 # Paari ajavahemiku ja ostujõu valemi täpsustamisel. 
@@ -33,11 +32,9 @@
 # Kasutajaliides oli tervikuna puudu
 
 # Mida õppisime:
-# Õppisime graafilise liidese tööpõhimõtteid Pygame'is, failiteede ja sõltuvuste haldamist eri keskkondades
+# Õppisime graafilise liidese tööpõhimõtteid Pygame'is, failiteede ja kogu kujunduste ja muu loomise kohta palju
 # Õppisime ka koostööd ja tööd ühise koodi kallal ning koodi väga palju testimist ja silumist 
 # Palju Eesti ajaloost ja allikate usaldusväärsusest
-
-
 
 
 import os
@@ -371,7 +368,9 @@ class Ajareis:
         self.kirjuta(self.viga, self.font_viga, PUNANE, 405)
 
     def joonista_tekstiekraan(self):
+        
         # kuvab täht-tähelt ilmuva reisiteksti ja pöörleva lille
+        
         rida = self.read[self.rea_nr]
         self.kirjuta(rida[:int(self.tahti_naha)], self.font_tekst, MUST, 230)
 
@@ -381,7 +380,8 @@ class Ajareis:
                            self.tahti_naha >= len(rida))
 
     def joonista_infoekraan(self, pealkiri):
-        # joonista pealkiri ja read, murdes pikad read sõnade vahelt."""
+        # kuvab pealkirja ja read
+        
         self.kirjuta(pealkiri, self.font_pealkiri, KULD, 85)
         y = 190
         for tekst in self.read:
@@ -398,7 +398,7 @@ class Ajareis:
         self.joonista_nupp(self.edasi_nupp, "Edasi")
 
     def joonista_lopuekraan(self):
-        # joonista reisi kokkuvõte ning uue reisi ja sulgemise nupud
+        # kuvab reisi kokkuvõtte ning uue reisi ja sulgemise nupud
         self.kirjuta("AJAREIS LÕPPES!", self.font_pealkiri, KULD, 180)
         self.kirjuta(f"Reisisid aastasse {self.aasta} ja võtsid kaasa "
                      f"{self.summa:.2f} €.", self.font_tekst, MUST, 280)
@@ -437,7 +437,7 @@ class Ajareis:
     # klaviatuur ja hiir
 
     def kasitle_klahvi(self, syndmus):
-        # liigu Enteriga edasi või muuda aktiivse kasti sisu 
+        # liigub edasi või muuda aktiivse kasti sisu 
         if syndmus.key == pygame.K_RETURN:
             self.edasi()
         elif self.olek == "sisestus":
@@ -468,7 +468,7 @@ class Ajareis:
             self.edasi()
 
     def kaivita(self):
-        # korda mängu põhitsüklit, kuni mängija akna sulgeb
+        # kordab mängu põhitsüklit, kuni mängija akna sulgeb
         while self.tootab:
             dt = self.kell.tick(FPS) / 1000
             for syndmus in pygame.event.get():
