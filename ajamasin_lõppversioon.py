@@ -74,6 +74,8 @@ class Ajareis:
         self.lille_kiirus = 45.0
         self.raam = self.laadi_pilt("raam-1000.png", (1000, 700))
         self.poosas = self.laadi_pilt("põõsad-1000marka.png", (900, 500))
+        self.leib = self.laadi_pilt("leib2.webp", (100, 100))
+        self.piim = self.laadi_pilt("piim.webp", (100, 100))
         self.ikoon = self.laadi_pilt("ikoon_100marka.png", None)
 
         uus_suurus = (
@@ -234,7 +236,7 @@ class Ajareis:
 
         sissejuhatus = [
             f"Ahhaa, sa soovid reisida {self.ajastu}...",
-            "Kui nii siis nii...",
+            "Kui nii, siis nii...",
             "...Käivitame ajamasina...",
             "...Hakkame startima...",
             "3 ... 2 ... 1 ...",
@@ -326,7 +328,7 @@ class Ajareis:
             ]
 
         if a <= 1917:
-            raha_yhik, kurss = "hõberubla või münt", 15
+            raha_yhik, kurss = "hõberubla või münti", 15
             leiva_hind, piima_hind = 0.4, 0.3
             kontekst = "Kasutusel olid eri piirkondade ja aegade mündid."
         elif a <= 1927:
@@ -507,7 +509,9 @@ class Ajareis:
             self.tulemuse_read,
             VALGE
         )
-
+        self.ekraan.blit(self.leib, (200, 450))
+        self.ekraan.blit(self.piim, (700, 450))
+        
     def joonista_lopuekraan(self):
         self.kirjuta("AJAREIS LÕPPES!", self.font_pealkiri, KULD, (LAIUS // 2, 180))
         self.kirjuta(
